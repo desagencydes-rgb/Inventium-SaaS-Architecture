@@ -7,6 +7,10 @@
 
 **Inventium** is a modern SaaS solution designed for real-time inventory tracking and supply chain analytics. Built on a serverless architecture, it delivers <100ms load times and supports multi-tenant data isolation.
 
+<p align="center">
+  <img width="1871" height="930" alt="image" src="https://github.com/user-attachments/assets/c7243030-921d-4f80-8de7-19f22f7e736b" />
+</p>
+
 > **🚀 Live Demo:** [Launch App](https://inventium.web.app)
 > *Click "Preview Demo Mode" on the login screen to instantly access the admin dashboard.*
 
