@@ -1,11 +1,11 @@
-# Inventium: Scalable SaaS Inventory Platform
+# Inventium: Inventory Management Web App
 
 ![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react)
 ![Firebase](https://img.shields.io/badge/Hosting-Google%20Firebase-orange?style=for-the-badge&logo=firebase)
-![Status](https://img.shields.io/badge/Status-Live%20Production-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Live%20Demo-green?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
 
-**Inventium** is a modern SaaS solution designed for real-time inventory tracking and supply chain analytics. Built on a serverless architecture, it delivers <100ms load times and supports multi-tenant data isolation.
+**Inventium** is a web app for real-time inventory tracking and stock analytics, built for a client on a serverless Firebase backend, with role-based access (Admin, Manager, Staff).
 
 <p align="center">
   <img width="1871" height="930" alt="image" src="https://github.com/user-attachments/assets/c7243030-921d-4f80-8de7-19f22f7e736b" />
@@ -16,7 +16,7 @@
 
 ## 🏗 High-Level Architecture
 
-The platform utilizes a **Serverless** architecture to minimize infrastructure costs while maximizing scalability.
+The platform utilizes a **Serverless** architecture to keep infrastructure costs low.
 
 * **Frontend:** **React 18** with **Next.js** patterns for component modularity.
 * **Backend & Auth:** **Google Firebase** (Auth & Firestore) for real-time data syncing and secure identity management.
@@ -28,7 +28,7 @@ The platform utilizes a **Serverless** architecture to minimize infrastructure c
 * Leveraged **Firestore Listeners** to push stock updates instantly to all connected clients without page reloads (WebSocket-like behavior).
 * Implemented optimistic UI updates to ensure interface responsiveness even on slow networks.
 
-### 2. Multi-Tenancy & Security
+### 2. Roles & Security
 * **Role-Based Access Control (RBAC):** Custom security rules to distinguish between Admin, Manager, and Staff permissions.
 * **Secure Auth:** Integrated Firebase Authentication for strictly typed session management.
 
